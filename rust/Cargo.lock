@@ -664,7 +664,7 @@ version = "1.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
 dependencies = [
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296)",
 ]
 
 [[package]]
@@ -840,7 +840,7 @@ dependencies = [
  "memchr",
  "rustc-hash",
  "smallvec",
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296)",
 ]
 
 [[package]]
@@ -1482,7 +1482,7 @@ checksum = "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec"
 [[package]]
 name = "pdf-redox"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/pdf-redox?rev=997f82c810d0b50b940cb6a6958d83149bb17c64#997f82c810d0b50b940cb6a6958d83149bb17c64"
+source = "git+https://github.com/codeandsolder/pdf-redox?rev=0b6d1179bedf1041ba6bf124953b76f4864ac8b3#0b6d1179bedf1041ba6bf124953b76f4864ac8b3"
 dependencies = [
  "color_quant",
  "fast_image_resize",
@@ -1498,7 +1498,7 @@ dependencies = [
  "thiserror",
  "wasm-bindgen",
  "write-fonts",
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=9c3b6e3f2d65dc0e02899b2153b8faed4cdf4c5e)",
 ]
 
 [[package]]
@@ -2702,6 +2702,11 @@ checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
 name = "zlib-rs"
 version = "0.6.8"
 source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296#1f746b2e90019666a0afadfb49740a5d13908296"
+
+[[package]]
+name = "zlib-rs"
+version = "0.6.8"
+source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=9c3b6e3f2d65dc0e02899b2153b8faed4cdf4c5e#9c3b6e3f2d65dc0e02899b2153b8faed4cdf4c5e"
 dependencies = [
  "rayon-core",
 ]
