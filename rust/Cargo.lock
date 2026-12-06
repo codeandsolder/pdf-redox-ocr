@@ -664,7 +664,7 @@ version = "1.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
 dependencies = [
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296)",
 ]
 
 [[package]]
@@ -836,11 +836,11 @@ dependencies = [
  "hayro-ccitt",
  "hayro-jbig2",
  "hayro-jpeg2000",
- "libjpeg-turbo-rs",
+ "libjpeg-turbo-rs 0.9.0",
  "memchr",
  "rustc-hash",
  "smallvec",
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296)",
 ]
 
 [[package]]
@@ -1065,6 +1065,15 @@ name = "libjpeg-turbo-rs"
 version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "083fece5e695fd3678ab4ec206f6beb23cc511c1f65e797812dc88f5502591fa"
+dependencies = [
+ "thiserror",
+]
+
+[[package]]
+name = "libjpeg-turbo-rs"
+version = "0.10.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "28db3fb0ca18ac61f71c79b36bfc598cc8806bff605e0dbef768f97b1fc0c5bc"
 dependencies = [
  "thiserror",
 ]
@@ -1482,14 +1491,14 @@ checksum = "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec"
 [[package]]
 name = "pdf-redox"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/pdf-redox?rev=997f82c810d0b50b940cb6a6958d83149bb17c64#997f82c810d0b50b940cb6a6958d83149bb17c64"
+source = "git+https://github.com/codeandsolder/pdf-redox?rev=9235c7ff541991444068b4840a6c153103c07882#9235c7ff541991444068b4840a6c153103c07882"
 dependencies = [
  "color_quant",
  "fast_image_resize",
  "fax",
  "hayro-interpret",
  "hayro-syntax",
- "libjpeg-turbo-rs",
+ "libjpeg-turbo-rs 0.10.0",
  "num-traits",
  "serde",
  "sha2",
@@ -1498,7 +1507,7 @@ dependencies = [
  "thiserror",
  "wasm-bindgen",
  "write-fonts",
- "zlib-rs",
+ "zlib-rs 0.6.8 (git+https://github.com/codeandsolder/zlib-rs-fast?rev=97a98eebc1c3fb21f34921d0cceed3a2d7c1d12c)",
 ]
 
 [[package]]
@@ -2702,6 +2711,11 @@ checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
 name = "zlib-rs"
 version = "0.6.8"
 source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296#1f746b2e90019666a0afadfb49740a5d13908296"
+
+[[package]]
+name = "zlib-rs"
+version = "0.6.8"
+source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=97a98eebc1c3fb21f34921d0cceed3a2d7c1d12c#97a98eebc1c3fb21f34921d0cceed3a2d7c1d12c"
 dependencies = [
  "rayon-core",
 ]
