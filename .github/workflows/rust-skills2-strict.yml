@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   strict-rust:
-    uses: codeandsolder/rust-skills2/.github/workflows/strict-rust.yml@eb26af40cf97d0b48b7c58acc9c08ed3a99690a1 # main
+    uses: codeandsolder/rust-skills2/.github/workflows/strict-rust.yml@e9b1e0c9a4ec0009f1d2281d7f24ce687e681b82 # main
     with:
       working-directory: rust
       apt-packages: poppler-utils
@@ -25,7 +25,7 @@ jobs:
     name: Strict Rust merge gate
     if: ${{ always() }}
     needs: [strict-rust]
-    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@b85250f71f2ed65b5b5fe65d9e2638679a365882 # main
+    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@fbb133ac4b86144b20347c514df27aed72253ab9 # main
     with:
       needs-json: ${{ toJSON(needs) }}
       expected-results: '[["strict-rust","success"]]'
