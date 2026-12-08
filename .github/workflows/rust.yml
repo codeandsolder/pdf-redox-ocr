@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   stable-core:
-    uses: codeandsolder/ci-workflows/.github/workflows/rust-sccache.yml@fd79d003c7f5b7993beca61f0ce1532136c33040 # main
+    uses: codeandsolder/ci-workflows/.github/workflows/rust-sccache.yml@b85250f71f2ed65b5b5fe65d9e2638679a365882 # main
     with:
       command: |
         bash -n run-auto.sh
@@ -28,7 +28,7 @@ jobs:
         RUSTDOCFLAGS=-Dwarnings cargo doc --locked --no-default-features --no-deps
       rust-components: "rustfmt clippy"
   native-pdf:
-    uses: codeandsolder/ci-workflows/.github/workflows/rust-sccache.yml@fd79d003c7f5b7993beca61f0ce1532136c33040 # main
+    uses: codeandsolder/ci-workflows/.github/workflows/rust-sccache.yml@b85250f71f2ed65b5b5fe65d9e2638679a365882 # main
     with:
       command: |
         bash .github/scripts/check-native-dependencies.sh
@@ -42,7 +42,7 @@ jobs:
     name: Rust CI merge gate
     if: ${{ always() }}
     needs: [stable-core, native-pdf]
-    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@fd79d003c7f5b7993beca61f0ce1532136c33040 # main
+    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@b85250f71f2ed65b5b5fe65d9e2638679a365882 # main
     with:
       needs-json: ${{ toJSON(needs) }}
       expected-results: '[["stable-core","success"],["native-pdf","success"]]'
