@@ -416,7 +416,8 @@ fn prepare_input(
     if let Some(evidence) = &input.audit().processing {
         eprintln!(
             "PDF processing optimization: {} -> {} bytes",
-            evidence.report.before.input_bytes, evidence.report.after_bytes
+            evidence.report.before.report().input_bytes,
+            evidence.report.after_bytes
         );
     }
     if reference
