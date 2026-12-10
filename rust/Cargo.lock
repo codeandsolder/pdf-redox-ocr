@@ -763,12 +763,12 @@ checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
 [[package]]
 name = "hayro-ccitt"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 
 [[package]]
 name = "hayro-cmap"
 version = "0.1.1"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "brotli",
  "hayro-postscript",
@@ -777,7 +777,7 @@ dependencies = [
 [[package]]
 name = "hayro-font"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -792,7 +792,7 @@ dependencies = [
 [[package]]
 name = "hayro-interpret"
 version = "0.9.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -809,7 +809,7 @@ dependencies = [
 [[package]]
 name = "hayro-jbig2"
 version = "0.4.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "fearless_simd",
  "hayro-ccitt",
@@ -818,7 +818,7 @@ dependencies = [
 [[package]]
 name = "hayro-jpeg2000"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "fearless_simd",
 ]
@@ -826,12 +826,12 @@ dependencies = [
 [[package]]
 name = "hayro-postscript"
 version = "0.2.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 
 [[package]]
 name = "hayro-syntax"
 version = "0.9.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=06882b03a452b0d75192e210a1963173d54e4b35#06882b03a452b0d75192e210a1963173d54e4b35"
+source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
 dependencies = [
  "hayro-ccitt",
  "hayro-jbig2",
@@ -1062,9 +1062,9 @@ dependencies = [
 
 [[package]]
 name = "libjpeg-turbo-rs"
-version = "0.9.0"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "083fece5e695fd3678ab4ec206f6beb23cc511c1f65e797812dc88f5502591fa"
+checksum = "28db3fb0ca18ac61f71c79b36bfc598cc8806bff605e0dbef768f97b1fc0c5bc"
 dependencies = [
  "thiserror",
 ]
@@ -1366,8 +1366,8 @@ dependencies = [
 
 [[package]]
 name = "oar-ocr"
-version = "0.11.0"
-source = "git+https://github.com/codeandsolder/cargo-patches.git?branch=generated%2Foar-image-features#c602a91c98a99786dde7fcd43531d0efbc072883"
+version = "0.11.2"
+source = "git+https://github.com/codeandsolder/cargo-patches.git?tag=oar-image-features-v0.0.4#2581a1c057eb207b8e451101d994f0ebd8d4df11"
 dependencies = [
  "image",
  "imageproc",
@@ -1380,14 +1380,15 @@ dependencies = [
  "serde",
  "serde_json",
  "tracing",
+ "unicode-bidi",
  "unicode-normalization",
  "unicode-properties",
 ]
 
 [[package]]
 name = "oar-ocr-core"
-version = "0.11.0"
-source = "git+https://github.com/codeandsolder/cargo-patches.git?branch=generated%2Foar-image-features#c602a91c98a99786dde7fcd43531d0efbc072883"
+version = "0.11.2"
+source = "git+https://github.com/codeandsolder/cargo-patches.git?tag=oar-image-features-v0.0.4#2581a1c057eb207b8e451101d994f0ebd8d4df11"
 dependencies = [
  "clipper2-rust",
  "dirs",
@@ -1411,9 +1412,9 @@ dependencies = [
 
 [[package]]
 name = "oar-ocr-derive"
-version = "0.11.0"
+version = "0.11.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "74ba5762de2ffa9d83badc7e79d25c11bbac7968d832896fea0d65c1e0aa72e0"
+checksum = "1c74851d5da8881c7590a361293a7078d551e4590b89da4680975b328efbc9fa"
 dependencies = [
  "darling",
  "proc-macro2",
@@ -1448,7 +1449,7 @@ checksum = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 [[package]]
 name = "ort"
 version = "2.0.0-rc.15"
-source = "git+https://github.com/codeandsolder/cargo-patches.git?branch=generated%2Foar-image-features#c602a91c98a99786dde7fcd43531d0efbc072883"
+source = "git+https://github.com/codeandsolder/cargo-patches.git?tag=oar-image-features-v0.0.4#2581a1c057eb207b8e451101d994f0ebd8d4df11"
 dependencies = [
  "ndarray",
  "ort-sys",
@@ -1460,7 +1461,7 @@ dependencies = [
 [[package]]
 name = "ort-sys"
 version = "2.0.0-rc.15"
-source = "git+https://github.com/codeandsolder/cargo-patches.git?branch=generated%2Foar-image-features#c602a91c98a99786dde7fcd43531d0efbc072883"
+source = "git+https://github.com/codeandsolder/cargo-patches.git?tag=oar-image-features-v0.0.4#2581a1c057eb207b8e451101d994f0ebd8d4df11"
 dependencies = [
  "lzma-rust2",
  "sha2",
@@ -1482,7 +1483,7 @@ checksum = "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec"
 [[package]]
 name = "pdf-redox"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/pdf-redox?rev=997f82c810d0b50b940cb6a6958d83149bb17c64#997f82c810d0b50b940cb6a6958d83149bb17c64"
+source = "git+https://github.com/codeandsolder/pdf-redox?rev=9b6b4e8029a65031eaa69d55b94b2ae21678cedc#9b6b4e8029a65031eaa69d55b94b2ae21678cedc"
 dependencies = [
  "color_quant",
  "fast_image_resize",
@@ -2333,6 +2334,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
 
 [[package]]
+name = "unicode-bidi"
+version = "0.3.18"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5c1cb5db39152898a79168971543b1cb5020dff7fe43c8dc468b0885f5e29df5"
+
+[[package]]
 name = "unicode-ident"
 version = "1.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2701,7 +2708,7 @@ checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
 [[package]]
 name = "zlib-rs"
 version = "0.6.8"
-source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=1f746b2e90019666a0afadfb49740a5d13908296#1f746b2e90019666a0afadfb49740a5d13908296"
+source = "git+https://github.com/codeandsolder/zlib-rs-fast?rev=0ecc6ba11666060947214ec9c0211f16b262e52a#0ecc6ba11666060947214ec9c0211f16b262e52a"
 dependencies = [
  "rayon-core",
 ]
