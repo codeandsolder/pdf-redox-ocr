@@ -763,12 +763,12 @@ checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
 [[package]]
 name = "hayro-ccitt"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 
 [[package]]
 name = "hayro-cmap"
 version = "0.1.1"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "brotli",
  "hayro-postscript",
@@ -777,7 +777,7 @@ dependencies = [
 [[package]]
 name = "hayro-font"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -792,7 +792,7 @@ dependencies = [
 [[package]]
 name = "hayro-interpret"
 version = "0.9.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -809,7 +809,7 @@ dependencies = [
 [[package]]
 name = "hayro-jbig2"
 version = "0.4.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "fearless_simd",
  "hayro-ccitt",
@@ -818,7 +818,7 @@ dependencies = [
 [[package]]
 name = "hayro-jpeg2000"
 version = "0.5.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "fearless_simd",
 ]
@@ -826,12 +826,12 @@ dependencies = [
 [[package]]
 name = "hayro-postscript"
 version = "0.2.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 
 [[package]]
 name = "hayro-syntax"
 version = "0.9.0"
-source = "git+https://github.com/codeandsolder/hayro?rev=2b22bc87c57547a47d41240000778ca68899e4ae#2b22bc87c57547a47d41240000778ca68899e4ae"
+source = "git+https://github.com/codeandsolder/hayro?rev=b8dbd67adfe0d1a777c57f0e88a120a1189304a3#b8dbd67adfe0d1a777c57f0e88a120a1189304a3"
 dependencies = [
  "hayro-ccitt",
  "hayro-jbig2",
@@ -1062,9 +1062,9 @@ dependencies = [
 
 [[package]]
 name = "libjpeg-turbo-rs"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28db3fb0ca18ac61f71c79b36bfc598cc8806bff605e0dbef768f97b1fc0c5bc"
+checksum = "9f35f0864a8c1af22a39ff24b3d78c099d16b6fd28aa691166c931b97302d865"
 dependencies = [
  "thiserror",
 ]
@@ -1483,7 +1483,7 @@ checksum = "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec"
 [[package]]
 name = "pdf-redox"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/pdf-redox?rev=0efdab0df2138ebb2040f9cf61fd60616ea4826e#0efdab0df2138ebb2040f9cf61fd60616ea4826e"
+source = "git+https://github.com/codeandsolder/pdf-redox?rev=1bce45c4f888f3b624a6cec9858d8fa4bedfd9f7#1bce45c4f888f3b624a6cec9858d8fa4bedfd9f7"
 dependencies = [
  "color_quant",
  "fast_image_resize",
