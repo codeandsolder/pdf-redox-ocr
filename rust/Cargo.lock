@@ -1483,7 +1483,7 @@ checksum = "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec"
 [[package]]
 name = "pdf-redox"
 version = "0.1.0"
-source = "git+https://github.com/codeandsolder/pdf-redox?rev=2b903f8c772d63a8746603241d688493df50244b#2b903f8c772d63a8746603241d688493df50244b"
+source = "git+https://github.com/codeandsolder/pdf-redox?rev=1e65392a7481e74a5994ceb57511ccd5f493c50d#1e65392a7481e74a5994ceb57511ccd5f493c50d"
 dependencies = [
  "color_quant",
  "fast_image_resize",
