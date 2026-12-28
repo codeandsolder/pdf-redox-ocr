@@ -1,5 +1,5 @@
 # Shared nightly compiler for portable SIMD dependencies and strict CI.
 [toolchain]
-channel = "nightly-2026-12-17"
+channel = "nightly-2026-12-24"
 profile = "minimal"
 components = ["clippy", "rustfmt"]
