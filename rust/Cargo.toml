@@ -18,7 +18,7 @@ num-traits = "0.2"
 unicode-normalization = "0.1"
 clap = { version = "4.5", features = ["derive"], optional = true }
 image = { version = "0.25.10", default-features = false, features = ["pnm", "png"] }
-pdf-redox = { git = "https://github.com/codeandsolder/pdf-redox", rev = "c42b0704320e9f9a29e34460bd9ca6f8142f19c6", package = "pdf-redox", optional = true, features = ["interpret"] }
+pdf-redox = { git = "https://github.com/codeandsolder/pdf-redox", rev = "c194ee0b1063ee41c6a9398fb3eac4d2c99f9606", package = "pdf-redox", optional = true, features = ["interpret"] }
 oar-ocr = { version = "=0.11.2", default-features = false, features = ["auto-download", "download-binaries", "simd"], optional = true }
 tempfile = "3.27"
 
