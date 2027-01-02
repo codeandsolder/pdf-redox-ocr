@@ -15,13 +15,13 @@ permissions:
 
 jobs:
   validate:
-    uses: codeandsolder/ci-workflows/.github/workflows/workflow-concurrency.yml@340cae526de957da45896ceb09e7478efe50720a # main
+    uses: codeandsolder/ci-workflows/.github/workflows/workflow-concurrency.yml@a04c0d8a4f8e48fcfd97988088698e078316fc6b # main
 
   merge-gate:
     name: Workflow policy merge gate
     if: ${{ always() }}
     needs: [validate]
-    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@340cae526de957da45896ceb09e7478efe50720a # main
+    uses: codeandsolder/ci-workflows/.github/workflows/merge-gate.yml@a04c0d8a4f8e48fcfd97988088698e078316fc6b # main
     with:
       needs-json: ${{ toJSON(needs) }}
       expected-results: '[["validate","success"]]'
